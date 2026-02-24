@@ -1,0 +1,6 @@
+node_modules
+dist
+*.local
+.env
+server/portfolio.db
+.DS_Store
